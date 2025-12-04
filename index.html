@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Configurações básicas da página -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio de Willian Vitorino</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Portfólio pessoal de Willian Vitorino</h1>
+  </header>
+
+  <!-- Menu de navegação -->
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#portifolio">Portfólio</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <main>
+    <!-- Seção "Sobre" -->
+    <section id="sobre" style="display:none;">
+      <h2>Sobre mim</h2>
+      <div class="sobre-conteudo-flex">
+        <div class="foto-perfil">
+          <img src="willian.jpeg" alt="Foto de Willian Vitorino">
+        </div>
+        <div class="bio-texto">
+          <p>
+            Olá! Me chamo Willian Vitorino, tenho 18 anos e moro em Guaramirim - SC.
+            Sou estudante de Ciência de Dados e me interesso por filosofia estoica.
+            Nos meus tempos livres toco violão, canto, jogo e gosto de estar em contato com a natureza.
+            Trabalho como montador mecânico de painéis de alta tensão e estudo programação nas horas vagas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção "Formação" -->
+    <section id="formacao" style="display:none;">
+      <h2>Minha Formação</h2>
+      <div class="formacao-card">
+        <div class="formacao-item">
+          <h3>Ensino Médio + Técnico em Ciência de Dados</h3>
+          <div class="formacao-meta">
+            <p class="formacao-instituicao">Cedup Perfeito Manoel de Aguiar</p>
+            <p class="formacao-ano">Concluído: 2025</p>
+          </div>
+          <p class="formacao-detalhes">
+            Ênfase em estatística básica, Python introdutório e visualização de dados.
+          </p>
+        </div>
+        <div class="formacao-item">
+          <h3>Tecnólogo em Ciência de Dados</h3>
+          <div class="formacao-meta">
+            <p class="formacao-instituicao">Uninter</p>
+            <p class="formacao-ano">Status: Em andamento</p>
+          </div>
+          <p class="formacao-detalhes">
+            Fundamentos de programação, bases de dados e análise exploratória.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção "Portfólio" -->
+    <section id="portifolio" style="display:none;">
+      <h2>Trabalhos e Projetos</h2>
+      <div id="portfolio-grid" class="portfolio-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Seção "Contato" -->
+    <section id="contato" style="display:none;">
+      <h2>Meu Contato</h2>
+      <form id="form-contato" action="#" method="POST" novalidate>
+        <label for="campo-mensagem">Sua Mensagem:</label>
+        <textarea name="mensagem" id="campo-mensagem" rows="5" required></textarea>
+
+        <label for="campo-nome">Seu Nome:</label>
+        <input type="text" name="nome" id="campo-nome" required>
+
+        <label for="campo_email">Insira seu email:</label>
+        <input type="email" name="Email" id="campo_email" required>
+
+        <input type="submit" value="Enviar Mensagem">
+      </form>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Willian Vitorino. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

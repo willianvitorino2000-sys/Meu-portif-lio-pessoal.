@@ -1,0 +1,319 @@
+/* ============================
+   LIMPEZA GLOBAL
+   ============================ */
+ul {
+  list-style-type: none; /* remove as bolinhas das listas */
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none; /* tira o sublinhado dos links */
+  color: #333;
+}
+
+/* ============================
+   MENU DE NAVEGAÇÃO
+   ============================ */
+nav li {
+  display: inline-block; /* itens lado a lado */
+  margin: 0 5px;
+}
+
+nav a {
+  display: block;
+  padding: 10px 15px;
+  background-color: #2C3E50;
+  color: white;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-family: Raleway, sans-serif;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+}
+
+nav ul {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  padding: 10px 0;
+  margin: 0;
+  z-index: 1000;
+}
+
+/* ============================
+   BODY E TIPOGRAFIA
+   ============================ */
+body {
+  padding-top: 60px;
+  font-family: Montserrat, sans-serif;
+  background-color: #F5F5F5;
+  color: #222;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #2C3E50;
+  font-family: Raleway, sans-serif;
+  margin: 18px 0;
+}
+
+section h2 {
+  color: #2C3E50;
+  border-bottom: 2px solid #333;
+  padding-bottom: 10px;
+  text-align: center;
+  font-size: 24px;
+  margin: 0 0 18px 0;
+}
+
+/* ============================
+   SEÇÕES
+   ============================ */
+section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  border-bottom: 1px solid #e6e6e6;
+  display: none;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+/* ============================
+   RODAPÉ
+   ============================ */
+footer {
+  text-align: center;
+  background-color: #BDC3C7;
+  padding: 18px 10px;
+  margin-top: 20px;
+}
+
+/* ============================
+   FORMULÁRIO DE CONTATO
+   ============================ */
+#contato input,
+#contato textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fff;
+}
+
+#contato input[type="submit"] {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.08s ease;
+}
+
+#contato input[type="submit"]:hover {
+  background-color: #34495E;
+  transform: translateY(-1px);
+}
+
+#contato input:focus,
+#contato textarea:focus {
+  border-color: #333;
+  outline: none;
+  box-shadow: 0 0 6px rgba(51,51,51,0.12);
+}
+
+#contato form {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 18px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+/* ============================
+   RESPONSIVIDADE
+   ============================ */
+@media (max-width: 900px) {
+  section { padding: 60px 16px; }
+}
+
+@media (max-width: 600px) {
+  nav li { display: block; margin: 8px 0; border-bottom: 1px solid #eee; }
+  nav ul { position: relative; padding: 8px 0; }
+  body { padding-top: 0; }
+  h1 { font-size: 22px; margin-top: 8px; }
+  section { padding: 40px 12px; min-height: auto; }
+  section .sobre-conteudo-flex { flex-direction: column; align-items: flex-start; gap: 16px; }
+}
+
+/* ============================
+   IMAGENS
+   ============================ */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ============================
+   SOBRE MIM
+   ============================ */
+section .sobre-conteudo-flex {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+section .foto-perfil {
+  flex: 0 0 250px;
+}
+
+section .foto-perfil img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+section .bio-texto {
+  flex-grow: 2;
+  font-family: Lato, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+section .bio-texto p {
+  margin: 0;
+}
+
+/* ============================
+   PORTFÓLIO
+   ============================ */
+#portifolio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-items: start;
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  #portifolio { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  #portifolio { grid-template-columns: 1fr; gap: 18px; }
+}
+
+.projeto-card {
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.projeto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.projeto-card h3 {
+  margin: 0 0 8px 0;
+  color: #2C3E50;
+  font-size: 18px;
+}
+
+.projeto-card a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 12px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.projeto-card a:hover {
+  background-color: #555;
+}
+
+/* ============================
+   FORMAÇÃO
+   ============================ */
+#formacao {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.formacao-card {
+  width: 100%;
+  max-width: 800px;
+  background: #FFFFFF;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.06);
+  padding: 24px;
+  margin: 0 auto;
+}
+
+.formacao-item + .formacao-item {
+  border-top: 1px dashed #ddd;
+  margin-top: 16px;
+  padding-top: 16px;
+}
+
+.formacao-item h3 {
+  font-size: 20px;
+  color: #2C3E50;
+  margin: 0 0 8px 0;
+}
+
+.formacao-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.formacao-instituicao,
+.formacao-ano {
+  font-size: 15px;
+  color: #666;
+  margin: 0;
+}
+
+.formacao-detalhes {
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .formacao-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+
